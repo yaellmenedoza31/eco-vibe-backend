@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Botella Reutilizable de Acero",
+    "price": 25,
+    "description": "Botella térmica de acero inoxidable, mantiene bebidas frías por 24h y calientes por 12h. Libre de BPA.",
+    "image": "https://imagenes.elpais.com/resizer/v2/XP5DWM3MUJGT7HCWNUMR5NESPE.png?auth=d7211e9d5f7380a5bae27a9b54f985c066d0f24486a017a430b1e99b79ac234c&width=1960&height=1103&smart=true",
+    "category": "Hogar"
+  },
+  {
+    "id": 2,
+    "name": "Bolsas de Tela Orgánica",
+    "price": 15,
+    "description": "Set de 3 bolsas de algodón orgánico para compras, reutilizables y resistentes. Capacidad de 5kg cada una.",
+    "image": "https://www.productoselcuate.mx/cdn/shop/files/bolsa1.jpg?v=1685931309",
+    "category": "Hogar"
+  },
+  {
+    "id": 3,
+    "name": "Cepillo de Dientes de Bambú",
+    "price": 7,
+    "description": "Cepillo biodegradable con cerdas naturales, libre de plástico. Empaque compostable.",
+    "image": "https://albayhernanz.es/wp-content/uploads/2020/01/2.jpg",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 4,
+    "name": "Jabón Natural de Lavanda",
+    "price": 5,
+    "description": "Jabón artesanal con ingredientes orgánicos y aceites esenciales. Sin químicos ni parabenos.",
+    "image": "https://mejorconsalud.as.com/wp-content/uploads/2014/01/barra-jabon-lavanda.jpg",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 5,
+    "name": "Cubiertos de Bambú Portátiles",
+    "price": 10,
+    "description": "Set de cubiertos reutilizables con estuche de tela. Incluye tenedor, cuchillo, cuchara y pajita.",
+    "image": "https://m.media-amazon.com/images/I/81-6QX8ku4L._AC_UF894,1000_QL80_.jpg",
+    "category": "Cocina"
+  },
+  {
+    "id": 6,
+    "name": "Envoltorios de Cera de Abeja",
+    "price": 25,
+    "description": "Alternativa ecológica al plástico adherente. Set de 3 tamaños, reutilizables hasta 1 año.",
+    "image": "https://www.nairamkitty.com/wp-content/uploads/2019/06/beewaxdiy.jpg",
+    "category": "Cocina"
+  },
+  {
+    "id": 7,
+    "name": "Shampoo Sólido Natural",
+    "price": 30,
+    "description": "Shampoo concentrado sin plástico. Equivale a 3 botellas tradicionales. Para todo tipo de cabello.",
+    "image": "https://laotraformadevivir.com/wp-content/uploads/2020/08/casa-natural-la-otra-forma-de-vivir-5-683x1024.jpg",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 8,
+    "name": "Pañuelos de Tela Reutilizables",
+    "price": 20,
+    "description": "Pack de 10 pañuelos de algodón orgánico. Suaves, lavables y duraderos.",
+    "image": "https://ecoceroresiduo.net/wp-content/uploads/reutilizables-sostenibles-apilamiento-detallado.webp",
+    "category": "Hogar"
+  },
+  {
+    "id": 9,
+    "name": "Cepillo para Verduras de Fibra",
+    "price": 15,
+    "description": "Cepillo de fibras naturales para limpiar frutas y verduras. Mango de madera certificada.",
+    "image": "https://super.albarsana.com/693-medium_default/cepillo-para-verduras-de-fibra-vegetal.jpg",
+    "category": "Cocina"
+  },
+  {
+    "id": 10,
+    "name": "Velas de Cera de Soja",
+    "price": 10,
+    "description": "Set de 3 velas aromáticas de cera vegetal. Sin tóxicos, 40 horas de duración cada una.",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.7prgNFdxnWfSQYVj0-Vp5QHaFj?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Hogar"
+  },
+  {
+    "id": 11,
+    "name": "Desodorante Natural en Barra",
+    "price": 17,
+    "description": "Desodorante libre de aluminio con aceites esenciales. Protección de 24 horas.",
+    "image": "https://cdnx.jumpseller.com/dobakaru/image/34196472/resize/640/640?1681706059",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 12,
+    "name": "Esponjas de Luffa Natural",
+    "price": 12,
+    "description": "Pack de 3 esponjas 100% biodegradables. Exfoliantes naturales para ducha.",
+    "image": "https://media.istockphoto.com/photos/luffa-sponges-picture-id467211852?k=20&m=467211852&s=612x612&w=0&h=N9kIL6PnyhP3LVNolU54IArWPz5lzwB-M1KfgDJwzFU=",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 13,
+    "name": "Contenedores de Vidrio con Tapa",
+    "price": 30,
+    "description": "Set de 5 contenedores de vidrio borosilicato con tapas herméticas de bambú.",
+    "image": "https://m.media-amazon.com/images/I/51Qjyx6XyLL._AC_.jpg",
+    "category": "Cocina"
+  },
+  {
+    "id": 14,
+    "name": "Manta de Algodón Orgánico",
+    "price": 25,
+    "description": "Manta tejida artesanalmente con algodón certificado. Suave y cálida, 150x200cm.",
+    "image": "https://th.bing.com/th/id/OIP.YUDVzHetOFFU_qUmuMEaawHaHa?w=202&h=202&c=7&r=0&o=7&pid=1.7&rm=3",
+    "category": "Hogar"
+  },
+  {
+    "id": 15,
+    "name": "Kit de Cuidado Dental Ecológico",
+    "price": 20,
+    "description": "Kit completo: cepillo de bambú, hilo dental vegano, enjuague natural y pasta en tabletas.",
+    "image": "https://img.freepik.com/fotos-premium/cuidado-bucal-ecologico-elevado-que-muestra-productos-dentales-innovadores-escenario-madera-sostenible_1000124-18703.jpg?w=2000",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 16,
+    "name": "Pajitas de Acero Inoxidable",
+    "price": 10,
+    "description": "Set de 6 pajitas metálicas reutilizables con cepillo limpiador y bolsa de transporte.",
+    "image": "https://i5.walmartimages.com.mx/mg/gm/3pp/asr/56ecc318-c699-48d4-8afd-e44fdbcd5358.60349a3794f93b12fbf3d38125bafac3.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff",
+    "category": "Cocina"
+  },
+  {
+    "id": 17,
+    "name": "Aceite Corporal de Coco Orgánico",
+    "price": 20,
+    "description": "Aceite puro de coco extra virgen. Hidratante natural para piel y cabello.",
+    "image": "https://st.depositphotos.com/1531666/4800/i/950/depositphotos_48003533-stock-photo-coconut-and-organic-coconut-oil.jpg",
+    "category": "Cuidado Personal"
+  },
+  {
+    "id": 18,
+    "name": "Macetas Biodegradables",
+    "price": 10,
+    "description": "Pack de 10 macetas de fibra de coco. Perfectas para germinar semillas, se plantan directo en tierra.",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/7141gdj2dyL._AC_SX522_.jpg ",
+    "category": "Hogar"
+  }
+]
